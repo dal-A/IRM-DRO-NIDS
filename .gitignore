@@ -1,37 +1,15 @@
-# Local environments, secrets, caches and editor state
-.venv/
-venv/
 __pycache__/
 *.py[cod]
-.pytest_cache/
-.idea/
-.vscode/
+.venv/
 .env
-.env.*
-*.pem
-*.key
-Thumbs.db
-.DS_Store
-
-# Third-party recordings, generated outputs and model checkpoints
-URL/
-raw_data/
-04_Results/
+.ipynb_checkpoints/
 outputs/
-results/
-scratch/
-*.dat
-*.hea
-*.atr
-*.pkl
-*.pickle
-*.joblib
-*.pt
-*.pth
-*.ckpt
-*.npz
 *.npy
+*.npz
+*.joblib
 *.log
-
-# Keep the compact, verified archive in Git; unpack locally when running.
-03_Data/qualified_indices/
+data/nsl/KDD*.txt
+data/unsw/UNSW*.csv
+data/netflow/
+.DS_Store
+Thumbs.db

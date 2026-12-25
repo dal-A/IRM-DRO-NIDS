@@ -1,3 +1,9 @@
-# Install using Python 3.12.4 and the matching CPU PyTorch build.
--r 02_Code/physiological_tool_selection/requirements.txt
--r 02_Code/P12_publication_figures_20261012_v1/requirements.txt
+numpy==2.4.1
+scipy==1.16.3
+pandas==2.3.3
+matplotlib==3.10.7
+joblib==1.5.3
+threadpoolctl==3.6.0
+Jinja2==3.1.6
+pillow==12.0.0
+scikit-learn==1.5.2
